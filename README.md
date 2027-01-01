@@ -42,3 +42,9 @@ Video will be added.
 1. Check the pins and `LINE_READS_HIGH`.
 2. Calibrate: sweep the sensors across the line for 5 seconds after power-on.
 3. Tune `KP` first, then `KD`, and add `KI` only if needed.
+
+## Practice track
+
+I designed a line follower practice track so our team could train on it. These are the working sketches.
+
+<img src="images/practice-track-sketches.jpg" width="400" alt="Paper sketches for the practice track">
