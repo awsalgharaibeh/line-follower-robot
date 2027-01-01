@@ -48,3 +48,7 @@ Video will be added.
 I designed a line follower practice track so our team could train on it. These are the working sketches.
 
 <img src="images/practice-track-sketches.jpg" width="400" alt="Paper sketches for the practice track">
+
+## Competition track
+
+<img src="images/competition-track.jpg" width="500" alt="Line follower competition track">
