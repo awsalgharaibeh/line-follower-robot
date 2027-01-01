@@ -45,7 +45,7 @@ Video will be added.
 
 ## Practice track
 
-I designed a line follower practice track so our team could train on it. These are the working sketches.
+I designed a line follower practice track so our team could train on it. It was modelled on competition tracks like the one below, with our own changes to improve it. These are the working sketches.
 
 <img src="images/practice-track-sketches.jpg" width="400" alt="Paper sketches for the practice track">
 
