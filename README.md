@@ -4,8 +4,16 @@
 
 ![ESP32](https://img.shields.io/badge/MCU-ESP32-blue) ![PID](https://img.shields.io/badge/Control-PID-green) ![Sensor](https://img.shields.io/badge/Sensor-TCRT5000_x5-orange)
 
+<p align="center">
+  <img src="images/lf-award.jpg" width="600" alt="Team Spectrum 2 receiving the 3rd place award, May 2025">
+</p>
+
 ## Overview
 A competition line follower built by a team covering programming, electrical and mechanical design.
+
+<p align="center">
+  <img src="images/lf-robots.jpg" width="600" alt="Spectrum team line follower robots at the competition">
+</p>
 
 ## How it works
 ```mermaid
@@ -26,4 +34,4 @@ flowchart LR
 I was responsible for **tuning the PID controller**.
 
 ## Status
-Documentation only for now. Code, photos and video will be added.
+Code and video will be added.
