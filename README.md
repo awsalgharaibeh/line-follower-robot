@@ -34,4 +34,11 @@ flowchart LR
 I was responsible for **tuning the PID controller**.
 
 ## Status
-Code and video will be added.
+Video will be added.
+
+## Code
+`line-follower/line-follower.ino` is a PID sketch **written afterwards as a reference**. It is not the competition code and has not been tested on hardware. Pins and gains are placeholders.
+
+1. Check the pins and `LINE_READS_HIGH`.
+2. Calibrate: sweep the sensors across the line for 5 seconds after power-on.
+3. Tune `KP` first, then `KD`, and add `KI` only if needed.
